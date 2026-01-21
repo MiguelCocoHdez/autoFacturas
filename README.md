@@ -4,6 +4,12 @@ Este repositorio contiene un **workflow de n8n** para la **ingesta automática d
 
 El flujo está diseñado para ser **eficiente en costes**, evitando llamadas innecesarias a OCR/LLM cuando una factura ya existe.
 
+# IMPORTANTE
+
+* Carpeta n8n: autoFacturas.json -> Workflow para importar a tu n8n || docker-compose -> Listo para iniciar
+* Carpeta factura-uploader: Codigo del front desarrollado en React
+
+
 ---
 
 ## 🚀 Funcionalidades principales
